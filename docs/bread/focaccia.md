@@ -1,7 +1,7 @@
 # Focaccia 
 
-This recipe can be warm or cold fermented depending on time constraints. The quantities suit a baking dish of about 30 X 35 cm. Near enough is good enough. All percentages are in baker's percentage.
-As this is a high hydration recipe it will produce a sticky dough, but with a bit of practice it can be worked with. Don't use extra flour to deal with the stickiness. Instead, lightly oiling your hands and/or bench. This makes it much easier to work with the dough.
+This recipe can be warm or cold fermented depending on time constraints. The quantities suit a baking dish of about 20 X 30 cm. Near enough is good enough. All percentages are in baker's percentage.
+As this is a high hydration recipe it will produce a sticky dough, but with a bit of practice it can be worked with. Don't use extra flour to deal with the stickiness. Instead, lightly oiling your hands and/or bench.
 
 ## Ingredients
 
@@ -21,7 +21,7 @@ As this is a high hydration recipe it will produce a sticky dough, but with a bi
 
 * [ ] 20g olive oil
 
-For toppings
+Toppings immediately before baking
 
 * [ ] 30 - 50g olive oil
 
@@ -40,7 +40,7 @@ For toppings
 
 * [ ] Autolyse rest for 20 - 60 minutes (improves gluted development)
 
-* [ ] Mix in salt and yeast for a minute or two and then oil until fully incorporated
+* [ ] Mix in salt & yeast for 3-4 minutes then oil until fully incorporated
 
     The oil will make the dough sloppy and it will struggle to incorporate initially but after about 3-5 minutes on a medium speed it will finally incorporate. This is much easier by machine than by hand.
 
