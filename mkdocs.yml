@@ -28,7 +28,7 @@ nav:
   - Slices:
     - Chocolate coconut slice: slices_biscuits/chocolate_coconut_slice.md
   - Christmas:
-    - Manna's steamed pudding: Christmas/nannas_steamed_pudding.md
+    - Nanna's steamed pudding: Christmas/nannas_steamed_pudding.md
 
 
 markdown_extensions:
