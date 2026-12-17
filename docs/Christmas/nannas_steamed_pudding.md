@@ -1,5 +1,5 @@
 # Nanna's steamed Christmas pudding
-The ingredients have been converted from the original imperial but otherwise unchanged. From memory, mum would make it with immitation glace cherries. They can prolly be added without adjusting the other fruit quantities.
+The ingredients have been converted from the original imperial but otherwise unchanged in the original ingredients list. There is an alternative ingredients list at the end for a bigger version which has been multiplied by 1.25. From memory, mum would make it with immitation glace cherries. They can prolly be added without adjusting the other fruit quantities as per the second ingredients list.
 
 ## Ingredients
 
@@ -21,11 +21,11 @@ The ingredients have been converted from the original imperial but otherwise unc
 * [ ] 30 ml brandy
 * [ ] 125 ml milk
 
-## Nanna's Method
+## Nanna's Method (for those who know what they're doing)
 
 * [ ] Beat butter and sugar to cream, add eggs one at a time & beat well, then dry ingredients, then brandy & milk, steam in buttered mould for 7 hours, serve with hard sauce [brandy butter].
 
-## Detailed Method (with the help of AI)
+## Detailed Method (with the help of AI for those who's cooking skills aren't so good)
 
 * [ ] Butter the steamer, press in a baking paper disc and butter the paper
 * [ ] Cream the butter and sugar until light
@@ -60,7 +60,7 @@ These quantities have just been multiplied by 1.25 (based on going from 4 to 5 e
 * [ ] 141 g mixed peel
 * [ ] 248 g breadcrumbs
 * [ ] 178 g plain flour
-* [ ] 71 g chopped almonds (untoasted, skin-on)
+* [ ] 71 g chopped almonds (untoasted, skin-on or off is fine)
 * [ ] ⅓ tsp ground ginger
 * [ ] ⅓ tsp allspice
 * [ ] ⅓ tsp cinnamon
