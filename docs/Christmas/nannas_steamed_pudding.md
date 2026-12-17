@@ -12,9 +12,9 @@ The ingredients have been converted from the original imperial but otherwise unc
 * [ ] 198 g breadcrumbs
 * [ ] 142 g plain flour
 * [ ] 57 g chopped almonds
-* [ ] 1 tablespoon ground ginger
-* [ ] 1 tablespoon allspice
-* [ ] 1 tablespoon cinnamon
+* [ ] 1 saltspoon ground ginger
+* [ ] 1 saltspoon allspice
+* [ ] 1 saltspoon cinnamon
 * [ ] 1 teaspoon salt
 * [ ] 1 teaspoon baking powder
 * [ ] 4 eggs
@@ -23,7 +23,7 @@ The ingredients have been converted from the original imperial but otherwise unc
 
 ## Nanna's Method
 
-* [ ] Beat butter and sugar to cream, add eggs one at a time & beat well, then dry ingredients, then brandy & milk, steam in buttered mould for 7 hours, serve with <unclear> sauce.
+* [ ] Beat butter and sugar to cream, add eggs one at a time & beat well, then dry ingredients, then brandy & milk, steam in buttered mould for 7 hours, serve with hard sauce [brandy butter].
 
 ## Detailed Method (with the help of AI)
 
