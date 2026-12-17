@@ -46,3 +46,27 @@ The ingredients have been converted from the original imperial but otherwise unc
 * [ ] Rest for 5-10 minutes, then turn out
 * [ ] To store, cool completely, wrap in fresh paper and foil, and keep somewhere cool and dark
 * [ ] On the day, re-steam for 2-3 hours to heat through
+
+
+## Alternative ingredient quantities based on a larger 2.8-3l steamer
+
+These quantities have just been multiplied by 1.25 (based on going from 4 to 5 eggs)
+
+* [ ] 2 tsp ground nutmeg (about 4 g)
+* [ ] 284 g butter
+* [ ] 284 g dark sugar
+* [ ] 425 g raisins
+* [ ] 425 g sultanas
+* [ ] 141 g mixed peel
+* [ ] 248 g breadcrumbs
+* [ ] 178 g plain flour
+* [ ] 71 g chopped almonds (untoasted, skin-on)
+* [ ] ⅓ tsp ground ginger
+* [ ] ⅓ tsp allspice
+* [ ] ⅓ tsp cinnamon
+* [ ] 1¼ tsp salt
+* [ ] 1¼ tsp baking powder
+* [ ] 5 eggs
+* [ ] 50 ml brandy
+* [ ] 156 ml milk
+* [ ] 150 g glacé cherries (rinsed, dried, quartered, tossed in 1 tbsp of the flour)
