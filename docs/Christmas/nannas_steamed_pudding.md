@@ -12,9 +12,9 @@ The ingredients have been converted from the original imperial but otherwise unc
 * [ ] 198 g breadcrumbs
 * [ ] 142 g plain flour
 * [ ] 57 g chopped almonds
-* [ ] 1 saltspoon ground ginger
-* [ ] 1 saltspoon allspice
-* [ ] 1 saltspoon cinnamon
+* [ ] 1 saltspoon (1/4 tsp) ground ginger
+* [ ] 1 saltspoon (1/4 tsp) allspice
+* [ ] 1 saltspoon (1/4 tsp) cinnamon
 * [ ] 1 teaspoon salt
 * [ ] 1 teaspoon baking powder
 * [ ] 4 eggs
