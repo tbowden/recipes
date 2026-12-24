@@ -6,7 +6,7 @@ For a 5.7 kg smoked half-leg ham.
 
 | Ingredient | Quantity |
 |---|---:|
-| St Agnes VSOP brandy | 60 ml |
+| St Agnes VSOP brandy | 60 ml (10ml/cap) |
 | Orange marmalade | 100 g |
 | Apricot jam | 100 g |
 | Brown sugar | 40 g |
